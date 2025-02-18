@@ -2,7 +2,8 @@
 # Overview
 Effective source control is essential to managing changes, working together on code, and keeping track of changes made to the eHealth Xpert platform. We used Git with GitHub after testing out a number of different version control systems.
 
-#Why we choose github 
+# Why we choose GitHub 
+
 Git repository management is possible with GitHub, a cloud-based hosting service. In addition to a number of collaboration tools like bug tracking, feature requests, task management, and continuous integration, it offers a web-based graphical user interface and access control. 
 
 # Reasons behind Selecting Git with GitHub
